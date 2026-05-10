@@ -1,0 +1,38 @@
+# ── Internal / AI files ────────────────────────────────────────
+CLAUDE.md
+AGENTS.md
+full_plan.md
+proofport/CLAUDE.md
+proofport/AGENTS.md
+
+# ── Scratch / draft HTML files ─────────────────────────────────
+Dashboard.html
+Landing.html
+Landing (1).html
+Landing v2.html
+
+# ── Debugging contract (not part of submission) ────────────────
+contracts/minimal_ink4/
+
+# ── Rust / Cargo build artifacts ───────────────────────────────
+contracts/**/target/
+
+# ── Next.js ────────────────────────────────────────────────────
+proofport/.next/
+proofport/out/
+proofport/build/
+proofport/node_modules/
+
+# ── Secrets / env ──────────────────────────────────────────────
+proofport/.env*
+.env
+.env.local
+.env*.local
+*.pem
+
+# ── OS / misc ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+*.tsbuildinfo
